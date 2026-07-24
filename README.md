@@ -6,6 +6,8 @@ Personal Linux configuration.
 
 - Hyprland
 - Waybar
-- Quickshell (learning project)
+- Quickshell (currently learning and experimenting)
 
-> Work in progress.
+## Status
+
+🚧 Work in progress.
