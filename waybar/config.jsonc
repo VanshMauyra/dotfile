@@ -1,0 +1,70 @@
+{
+  "height": 26,
+  "spacing": 8,
+
+  "modules-left": [
+    "hyprland/workspaces",
+    "custom/active-window"
+  ],
+
+  "modules-center": [
+    "mpris"
+  ],
+  "modules-right": [
+    "network",
+    "pulseaudio",
+    "battery",
+    "clock",
+    "custom/notifications"
+  ],
+    "network": {
+    "format-wifi": "󰖩",
+    "format-ethernet": "󰈀",
+    "format-disconnected": "󰖪",
+    "tooltip-format": "{essid} ({signalStrength}%)",
+    "on-click": "networkmanager_dmenu"
+  },
+  "pulseaudio": {
+    "format": "{icon} {volume}%",
+    "format-muted": "󰖁 Muted",
+    "format-icons": {
+      "default": [
+        "",
+        "",
+        ""
+      ]
+    },
+    "on-click": "pavucontrol",
+    "on-scroll-up": "wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%+",
+    "on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"
+  },
+  "custom/notifications": {
+    "format": "󰂚",
+    "tooltip": false,
+    "on-click": "swaync-client -t"
+  },
+    "mpris": {
+       "format": "{player_icon} {dynamic}",
+       "format-paused": " {dynamic}",
+       "player_icons": {
+         "default": "󰎆",
+         "firefox": "󰈹",
+         "chromium": "",
+         "spotify": "",
+         "mpv": "󰐹"
+       },
+    "status-icons": {
+      "paused": ""
+    },
+    "dynamic-len": 40,
+    "max-length": 50,
+    "tooltip": true
+    },
+
+    "custom/active-window": {
+       "exec": "$HOME/dotfiles/scripts/active-window.sh",
+       "return-type":"json",
+    "interval": 1
+  }
+}
+

@@ -1,0 +1,27 @@
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+}
+
+window#waybar {
+    background: transparent;
+    margin-top: 6px;
+}
+
+#workspaces,
+#window,
+#network,
+#pulseaudio,
+#battery,
+#clock,
+#mpris,
+#custom-notifications {
+    background: rgba(30, 30, 30, 0.75);
+    color: white;
+
+    padding: 0 12px;
+    margin: 6px 4px;
+
+    border-radius: 12px;
+}
+
